@@ -80,10 +80,7 @@ a { color: inherit; }
 .top__in { display: flex; align-items: center; gap: 2rem; height: 68px; }
 .brand { display: flex; align-items: center; gap: .7rem; text-decoration: none; font: 700 1.15rem/1 var(--display); }
 .brand em { font-style: normal; font-weight: 500; color: var(--ink-2); }
-.brand__flag { display: grid; grid-template-rows: repeat(3, 5px); width: 22px; border-radius: 3px; overflow: hidden; }
-.brand__flag i:nth-child(1) { background: var(--ink); }
-.brand__flag i:nth-child(2) { background: var(--red); }
-.brand__flag i:nth-child(3) { background: var(--gold); }
+.brand__logo { width: 34px; height: 34px; border-radius: 50%; flex: none; }
 .top__nav { display: flex; gap: 1.6rem; margin-left: auto; }
 .top__nav a { text-decoration: none; font-size: var(--fs-small); color: var(--ink-2); }
 .top__nav a:hover { color: var(--ink); }
